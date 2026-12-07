@@ -1,3 +1,14 @@
-div{
-    color: blue;
+html {
+  scroll-padding-top: 70px;
+}
+
+.hero {
+  min-height: 100vh;
+  background-color: #f0f4f8; 
+}
+
+.hero-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover; 
 }
