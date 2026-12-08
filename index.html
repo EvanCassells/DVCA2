@@ -16,9 +16,14 @@
             <header id="herosection" class="hero col-lg-4 d-flex align-items-center">
                 <div class="container text-center">
                     <img id="hero-photo" src="images/profilephoto.png" alt="profile"
-                        class="rounded-circle border border-3 border-black shadow object-fit-cover">
+                        class="rounded-circle border border-3 border-black shadow-lg object-fit-cover">
                     <h2 class="fw-bold display-4">Evan Cassells</h2>
-                    <p class="lead mb4">4th Year Computing with Software Development</p>
+                    <hr class="border border-black">
+                    <p class="lead mb4"><strong>4th Year Computing with Software Development</strong></p>
+                    <p class="lead mb4"><strong>TUD Tallaght</strong></p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+                        Contact
+                    </button>
                 </div>
             </header>
             <div class="col-lg-8 py-5 px-4">
@@ -27,9 +32,13 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">About me</h2>
-                                <p class="card-text">My name is Evan Cassells, I'm a 4th year student at TUD tallaght
-                                    studying
-                                    Computing wth Software Development. </p>
+                                <hr class="border border-black">
+                                <p class="card-text">
+                                    My name is Evan Cassells, I'm a 4th year student at TUD tallaght studyingComputing
+                                    wth Software Development. I have been writing code for 5 years and I have a keen
+                                    interest in web design. I have experience with many programming languages and
+                                    frameworks, with a particular focus on typescript and react.
+                                </p>
                             </div>
                         </div>
                     </section>
@@ -37,7 +46,9 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">Education</h2>
-                                <p class="card-text">I am currently in my 4th year of my degree in Computing with Software Development, you can see my grades so far below</p>
+                                <hr class="border border-black">
+                                <p class="card-text">I am currently in my 4th year of my degree in Computing with
+                                    Software Development, you can see my grades so far below</p>
                                 <div class="row g-2 mb-3">
                                     <div class="col-sm-6">
                                         <label for="yearSelect" class="form-label">Year</label>
@@ -72,6 +83,7 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">Projects</h2>
+                                <hr class="border border-black">
                                 <p class="card-text"></p>
                             </div>
                         </div>
@@ -80,6 +92,7 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">Experience</h2>
+                                <hr class="border border-black">
                                 <p class="card-text"></p>
                             </div>
                         </div>
@@ -88,6 +101,7 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">Skills and Achievements</h2>
+                                <hr class="border border-black">
                                 <p class="card-text"></p>
                             </div>
                         </div>
@@ -96,11 +110,21 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body text-align-center">
                                 <h2 class="h4 card-title">Contact me</h2>
-                                <p class="card-text">Phone: +353 087381102</p>
-                                <p class="card-text">Email: evanca2019@gmail.com</p>
+                                <hr class="border border-black">
+                                <p class="card-text"><strong>Email: </strong> <a
+                                        href="mailto:evanca2019@gmail.com">evanca2019@gmail.com</a></p>
                                 <p class="card-text">
-                                    Linkedin: <a href="https://www.linkedin.com/in/evan-cassells/">Evan Cassells</a>
+                                    <strong>LinkedIn: </strong><a
+                                        href="https://www.linkedin.com/in/evan-cassells/">https://www.linkedin.com/in/evan-cassells/</a>
                                 </p>
+                                <p class="card-text"><strong>Github: </strong><a
+                                        href="https://github.com/EvanCassells">https://github.com/EvanCassells</a>
+                                </p>
+                                <p class="card-text"><strong>Location: </strong> Dublin, Ireland</p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#contactModal">
+                                    Contact
+                                </button>
                             </div>
                         </div>
                     </section>
@@ -117,6 +141,27 @@
         </div>
     </div>
     <footer></footer>
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Contact Me</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Email:</strong> <a href="mailto:evanca2019@gmail.com">evanca2019@gmail.com</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/evan-cassells"
+                            target="_blank">linkedin.com/in/evan-cassells</a></p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/EvanCassells"
+                            target="_blank">github.com/EvanCassells</a></p>
+                    <p class="mb-0"><strong>Location:</strong> Dublin, Ireland</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
