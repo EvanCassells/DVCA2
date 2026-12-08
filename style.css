@@ -4,12 +4,14 @@ html {
 
 .hero {
   min-height: 100vh;
-  background-color: linear-gradient(135deg, #1e3c72, #2a5298); 
+  background-color:#e0e0e05d; 
+  border: 6px solid #9e9e9e00;
+
 }
 
 .hero-photo {
   width: 200px;
   height: 200px;
   object-fit: cover;
-  border: 5px solid #fff;
+  border: 6px solid #9e9e9e00;
 }
