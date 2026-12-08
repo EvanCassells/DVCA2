@@ -1,3 +1,5 @@
+// Grade Table component
+
 const grades = {
     1: {
         1: [["Computer Architecture", "C+"], ["Discrete Maths 1", "C"], ["Critical Skills", "D"], ["Business & Information Systems", "C"], ["Visual Design & UX", "B"], ["Software Development 1", "C"]],
@@ -9,7 +11,7 @@ const grades = {
     },
     3: {
         1: [["Server Side Web Development", "C-"], ["Big Data Technologies", "B-"], ["Data Structures and Algorithms", "A"], ["Operating Systems", "B-"], ["Digital Transformation", "B"]],
-        2: [["Experiential Learning", "Completed"]]
+        2: [["Experiential Learning On Campus", "Completed"]]
     }
 };
 
@@ -27,3 +29,44 @@ yearSelect.addEventListener("change", showGrades);
 semSelect.addEventListener("change", showGrades);
 
 showGrades();
+
+// Project Table component
+
+const projects = [
+    {
+        title: "SoundSync",
+        year: "4th Year",
+        description: "A music compatibility scoring app",
+        skills: ["TypeScript", "React", "APIs"],
+        link: "https://github.com/evancassells/SoundSync"
+    },
+    {
+        title: "Forever",
+        year: "3rd Year",
+        description: "An online E-commerce platform",
+        skills: ["JavaScript", "Fullstack Development", "Databases"],
+        link: "https://github.com/evancassells/forever"
+    },
+    {
+        title: "Currency Exchange",
+        year: "4th Year",
+        description: "A currency exchange app using an API",
+        skills: ["C#", "APIs", "Blazor"],
+        link: "https://evancassells.github.io/CurrencyExchange/"
+    }
+];
+
+function showProjects() {
+    document.getElementById("projectsBody").innerHTML = projects
+        .map(p => `<tr>
+            <td>
+                <a href="${p.link}" target="_blank" rel="noopener" class="fw-semibold">${p.title}</a>
+                <div class="small text-muted">${p.description}</div>
+            </td>
+            <td><span class="badge bg-secondary">${p.year}</span></td>
+            <td>${p.skills.map(s => `<span class="badge text-bg-light border me-1">${s}</span>`).join("")}</td>
+        </tr>`)
+        .join("");
+}
+
+showProjects();
