@@ -37,7 +37,34 @@
                         <div class="card h-100 shadow-sm">
                             <div class="card-body">
                                 <h2 class="h4 card-title">Education</h2>
-                                <p class="card-text"></p>
+                                <p class="card-text">I am currently in my 4th year of my degree in Computing with Software Development, you can see my grades so far below</p>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-sm-6">
+                                        <label for="yearSelect" class="form-label">Year</label>
+                                        <select class="form-select" id="yearSelect">
+                                            <option value="1">Year 1</option>
+                                            <option value="2">Year 2</option>
+                                            <option value="3">Year 3</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="semSelect" class="form-label">Semester</label>
+                                        <select class="form-select" id="semSelect">
+                                            <option value="1">Semester 1</option>
+                                            <option value="2">Semester 2</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>Module</th>
+                                            <th>Grade</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="gradesBody"></tbody>
+                                </table>
                             </div>
                         </div>
                     </section>
