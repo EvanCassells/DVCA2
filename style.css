@@ -4,11 +4,12 @@ html {
 
 .hero {
   min-height: 100vh;
-  background-color: #f0f4f8; 
+  background-color: linear-gradient(135deg, #1e3c72, #2a5298); 
 }
 
 .hero-photo {
-  width: 180px;
-  height: 180px;
-  object-fit: cover; 
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid #fff;
 }
