@@ -126,3 +126,58 @@ function showExperience() {
 }
 
 showExperience();
+
+// Skills component
+
+const levels = {
+    1: { label: "Beginner", colour: "bg-danger" },
+    2: { label: "Intermediate", colour: "bg-warning" },
+    3: { label: "Advanced", colour: "bg-success" }
+};
+
+const skills = {
+    languages: [
+        { name: "TypeScript", level: 3 },
+        { name: "JavaScript", level: 3 },
+        { name: "Python", level: 3 },
+        { name: "Java", level: 2 },
+        { name: "C#", level: 2 },
+        { name: "C++", level: 1 },
+        { name: "SQL", level: 2 },
+        { name: "Bash", level: 1 }
+    ],
+    frameworks: [
+        { name: "React", level: 3 },
+        { name: "Django", level: 2 },
+        { name: "Blazor", level: 2 },
+        { name: "Svelte", level: 1 },
+        { name: "Express.js", level: 3 },
+        { name: "Next.js", level: 1 }
+    ],
+    tools: [
+        { name: "Git", level: 3 },
+        { name: "Linux", level: 2 },
+        { name: "AWS", level: 2 },
+        { name: "Azure", level: 1 },
+        { name: "Docker", level: 2 },
+        { name: "SSH/RDP", level: 2 },
+        { name: "Virtual Machines", level: 2 }
+    ]
+};
+
+document.getElementById("skillSelect");
+
+function showSkills() {
+    document.getElementById("skillsBody").innerHTML = skills[skillSelect.value]
+        .map(s => {
+            const lvl = levels[s.level];
+            return `<tr>
+                <td>${s.name}</td>
+                <td><span class="badge ${lvl.colour}">${lvl.label}</span></td>
+            </tr>`;
+        })
+        .join("");
+}
+
+document.addEventListener("change", showSkills);
+showSkills();

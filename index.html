@@ -132,6 +132,23 @@
                                 <h2 class="h4 card-title">Skills and Achievements</h2>
                                 <hr class="border border-secondary">
                                 <p class="card-text"></p>
+                                <label for="skillSelect" class="form-label">Category</label>
+                                <select class="form-select mb-3" id="skillSelect">
+                                    <option value="languages">Languages</option>
+                                    <option value="frameworks">Frameworks</option>
+                                    <option value="tools">Tools</option>
+                                </select>
+                                <div class="table-responsive">
+                                    <table class="table table-striped align-middle">
+                                        <thead>
+                                            <tr>
+                                                <th>Skill</th>
+                                                <th style="width: 60%">Proficiency</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="skillsBody"></tbody>
+                                    </table>
+                                </div>
                             </div>
                         </div>
                     </section>
