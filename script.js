@@ -53,6 +53,13 @@ const projects = [
         description: "A currency exchange app using an API",
         skills: ["C#", "APIs", "Blazor"],
         link: "https://evancassells.github.io/CurrencyExchange/"
+    },
+    {
+        title: "Tiles & Floor Store",
+        year: "2nd Year",
+        description: "An E-commerce store",
+        skills: ["Python", "Django", "Stripe"],
+        link: "https://github.com/EvanCassells/Tiles-And-Flooring-Store"
     }
 ];
 
@@ -70,3 +77,52 @@ function showProjects() {
 }
 
 showProjects();
+
+// Experience table component
+
+const experience = [
+    {
+        module: "AWS",
+        description: "I learned the basics of multiple AWS services used commonly in enterprise",
+        skills: ["EC2", "S3", "Lambda"],
+    },
+    {
+        module: "Azure",
+        description: "I learned the basics of multiple Azure services used commonly in enterprise",
+        skills: ["IAM", "Azure VMs"],
+    },
+    {
+        module: "AWS Skillbuilder",
+        description: "I learned the basics of Machine Learning, and how to use AI",
+        skills: ["AI", "RAG", "Machine Learning"]
+    },
+    {
+        module: "Virtual Machines",
+        description: "I learned how to create and configure virtual machines, as well as configure RDP and SSH",
+        skills: ["Virtual Machines", "SSH", "VirtualBox", "RDP"]
+    },
+    {
+        module: "Red Hat Linux System Administration",
+        description: "I completed a red hat linux course for System Administration",
+        skills: ["System Administration", "Linux", "Operating Systems"]
+    },
+    {
+        module: "IBM Skillsbuild",
+        description: "I completed multiple IBM skillsbuild courses around proper presentation and communication",
+        skills: ["Communication", "Presentation"]
+    }
+];
+
+function showExperience() {
+    document.getElementById("experienceBody").innerHTML = experience
+        .map(e => `<tr>
+            <td>
+                <div>${e.module}</div>
+                <div class="small text-muted">${e.description}</div>
+            </td>
+            <td>${e.skills.map(s => `<span class="badge text-bg-light border me-1">${s}</span>`).join("")}</td>
+        </tr>`)
+        .join("");
+}
+
+showExperience();
