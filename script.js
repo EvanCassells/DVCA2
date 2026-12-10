@@ -165,7 +165,7 @@ const skills = {
     ]
 };
 
-document.getElementById("skillSelect");
+const skillSelect = document.getElementById("skillSelect");
 
 function showSkills() {
     document.getElementById("skillsBody").innerHTML = skills[skillSelect.value]
