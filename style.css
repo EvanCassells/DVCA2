@@ -9,10 +9,6 @@ html {
 
 }
 
-#aboutme {
-    font-size: x-large;
-}
-
 @media (min-width: 992px) {
   .hero {
     position: sticky;
@@ -20,4 +16,12 @@ html {
     height: 100vh;
     align-self: flex-start;
   }
+}
+
+.cursor {
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
 }

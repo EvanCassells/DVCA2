@@ -7,23 +7,34 @@
     <title>Evan Cassells</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="container-fluid">
         <div class="row">
-            <header class="hero col-lg-4 d-flex align-items-center">
+            <header class="hero col-lg-4 d-flex justify-content-start pt-5">
                 <div class="container text-center">
                     <img id="hero-photo" src="images/profilephoto.png" alt="profile"
                         class="rounded-circle border border-3 border-black shadow-lg object-fit-cover">
                     <h2 class="fw-bold display-4">Evan Cassells</h2>
                     <hr class="border border-black">
-                    <p class="lead mb4"><strong>4th Year Computing with Software Development</strong></p>
-                    <p class="lead mb4"><strong>TUD Tallaght</strong></p>
-                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
-                        Contact
-                    </button>
+                    <p class="lead mb4 fs-3"><strong>4th Year Computing with Software Development</strong></p>
+                    <p class="lead mb4 fs-3"><strong>TUD Tallaght</strong></p>
+                    <p class="fs-4 mb-4">
+                        <span id="typed-text" class="text-primary fw-bold"></span><span class="cursor">|</span>
+                    </p>
+                    <hr class="border border-black">
+                    <div class="pt-3 d-flex flex-wrap justify-content-center gap-2">
+                        <button type="button" class="btn btn-lg btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#contactModal">
+                            Contact
+                        </button>
+                        <a href="Evan_Cassells_CV.pdf" download class="btn btn-lg btn-outline-inverse">
+                            <i class="bi bi-download me-2"></i>Download CV
+                        </a>
+                    </div>
                 </div>
             </header>
             <div class="col-lg-8 p-0">
@@ -53,7 +64,7 @@
                             <div class="card-body">
                                 <h2 class="h4 card-title">About me</h2>
                                 <hr class="border border-secondary">
-                                <p id="aboutme" class="card-text">
+                                <p class="card-text fs-4">
                                     My name is Evan Cassells, I'm a 4th year student at TUD tallaght studying
                                     Computing
                                     wth Software Development. I have been writing code for 5 years and I have a keen
@@ -75,7 +86,7 @@
                             <div class="card-body">
                                 <h2 class="h4 card-title">Education</h2>
                                 <hr class="border border-secondary">
-                                <p class="card-text">I am currently in my 4th year of my degree in Computing with
+                                <p class="card-text fs-4">I am currently in my 4th year of my degree in Computing with
                                     Software Development, you can see my grades so far below</p>
                                 <div class="row g-2 mb-3">
                                     <div class="col-sm-6">
@@ -111,7 +122,7 @@
                             <div class="card-body">
                                 <h2 class="h4 card-title">Projects</h2>
                                 <hr class="border border-secondary">
-                                <p class="card-text">Some of the projects I've worked on.</p>
+                                <p class="card-text fs-4">Here are some of the projects I've worked on so far.</p>
                                 <div class="table-responsive">
                                     <table class="table table-striped align-middle">
                                         <thead>
@@ -132,7 +143,8 @@
                             <div class="card-body">
                                 <h2 class="h4 card-title">Experience</h2>
                                 <hr class="border border-secondary">
-                                <p class="card-text">As a part of our 3rd Year Internship, I completed the on-campus
+                                <p class="card-text fs-4">As a part of our 3rd Year Internship, I completed the
+                                    on-campus
                                     experiental learning program which gave me useful experience with many
                                     enterprise
                                     technologies, tools, and services.</p>
@@ -203,7 +215,13 @@
                             <div class="card-body">
                                 <h2 class="h4 card-title">Hobbies and Interests</h2>
                                 <hr class="border border-secondary">
-                                <p class="card-text"></p>
+                                <p class="card-text fs-4">Outside of programming, I have strong interest in
+                                    fashion,
+                                    particularly archive and second hand clothing. I also love videogames, some of my
+                                    favourites include The Binding of Isaac, TF2, and Minecraft. I love to play chess
+                                    and sudoku in my free time too, as this helps me keep my brain challenged. I also
+                                    have a passion for cinema, it is by far my favourite medium of entertainment. Some
+                                    of my favourites include Whiplash, Barry Lyndon, and La Haine</p>
                             </div>
                         </div>
                     </section>

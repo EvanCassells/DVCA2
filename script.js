@@ -182,5 +182,38 @@ function showSkills() {
 document.addEventListener("change", showSkills);
 showSkills();
 
+// Rotating Tagline  
 
+const phrases = ["Software Developer", "Web Designer", "Full Stack Developer"];
+const typedText = document.getElementById("typed-text");
 
+let phraseIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeTagline() {
+    const phrase = phrases[phraseIndex];
+
+    if (deleting) {
+        charIndex--;
+    } else {
+        charIndex++;
+    }
+
+    typedText.textContent = phrase.slice(0, charIndex);
+
+    let delay = deleting ? 50 : 100;
+
+    if (!deleting && charIndex === phrase.length) {
+        deleting = true;
+        delay = 1500;
+    } else if (deleting && charIndex === 0) {
+        deleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        delay = 400;
+    }
+
+    setTimeout(typeTagline, delay);
+}
+
+typeTagline();
