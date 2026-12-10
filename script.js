@@ -181,3 +181,6 @@ function showSkills() {
 
 document.addEventListener("change", showSkills);
 showSkills();
+
+
+

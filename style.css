@@ -12,3 +12,12 @@ html {
 #aboutme {
     font-size: x-large;
 }
+
+@media (min-width: 992px) {
+  .hero {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: flex-start;
+  }
+}
